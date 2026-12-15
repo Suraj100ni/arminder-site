@@ -47,15 +47,13 @@ site (`arminder-it.github.io`) or a project site
 
 The contact form has no server (GitHub Pages is static hosting), so
 a valid form opens the visitor's own email app addressed to
-`operations@itssorted.com`, with the message already filled in.
+`surajsingh90697@gmail.com`, with the message already filled in.
 Nothing entered on the site is stored on the site.
 
 ## TO CONFIRM before publishing — do not skip these
 
-1. **Contact email.** The site uses `operations@itssorted.com`,
-   the operations inbox already on record. Confirm this is the
-   address to publish, or supply a different personal email and
-   replace it in every page (search for `operations@itssorted.com`).
+1. **Contact details.** The site uses `surajsingh90697@gmail.com` and
+   +91 8572090697, as confirmed by Arminder on 2026-12-15.
 2. **Policy pages are drafts.** Privacy Policy, Terms of Service
    and Cancellation Policy each carry a visible "Draft — please
    review before publishing" note. They are written for a personal

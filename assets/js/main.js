@@ -47,8 +47,8 @@
       var body = encodeURIComponent("Name: " + name + "\nEmail: " + email + "\nTopic: " + topic + "\n\n" + message);
       var ok = document.getElementById("form-ok");
       ok.hidden = false;
-      ok.textContent = "Thanks — your email app should now open with the message ready to send to operations@itssorted.com. If it does not open, email that address directly.";
-      window.location.href = "mailto:operations@itssorted.com?subject=" + subject + "&body=" + body;
+      ok.textContent = "Thanks — your email app should now open with the message ready to send to surajsingh90697@gmail.com. If it does not open, email that address directly.";
+      window.location.href = "mailto:surajsingh90697@gmail.com?subject=" + subject + "&body=" + body;
     });
   }
 })();
