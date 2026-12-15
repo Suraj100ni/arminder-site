@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Arminder — IT &amp; Operations, SpotX and Spotlight</title>
+<meta name="description" content="Contact Arminder: email operations@itssorted.com, or use the form on this page. For a screen that is down, a SpotX question, or work you want to discuss.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Arminder<span>.</span><small>IT &amp; Operations</small></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../about/">About</a>
+      <a href="../work/">Work</a>
+      <a href="../contact/">Contact</a>
+      <a href="../support/">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <p class="eyebrow">Contact</p>
+    <h1>Write to me. I read it myself.</h1>
+    <p class="lede">The fastest way to reach me is email: <a href="mailto:operations@itssorted.com">operations@itssorted.com</a>. That is the operations inbox I actually work from. The form below does the same thing — it opens your email app with the message addressed to me. Nothing you type here is stored on this site.</p>
+  </div>
+
+  <section class="wrap">
+    <form id="contact-form" action="mailto:operations@itssorted.com" method="post" enctype="text/plain" novalidate>
+      <label for="cf-name">Your name</label>
+      <input type="text" id="cf-name" name="name" autocomplete="name" required>
+
+      <label for="cf-email">Your email</label>
+      <input type="email" id="cf-email" name="email" autocomplete="email" required>
+      <p class="field-hint">I reply to this address. Double-check it — a wrong address means no reply.</p>
+
+      <label for="cf-topic">What is this about?</label>
+      <select id="cf-topic" name="topic">
+        <option>A screen is down / something isn&rsquo;t playing</option>
+        <option>A SpotX question</option>
+        <option>Work / a project to discuss</option>
+        <option>Something else</option>
+      </select>
+
+      <label for="cf-message">Your message</label>
+      <textarea id="cf-message" name="message" required></textarea>
+      <p class="field-hint">If it&rsquo;s a screen problem, the details on the <a href="../support/">Support page</a> — where it is, what should be playing, when you noticed — save a round of questions.</p>
+
+      <p class="form-error" id="form-error" role="alert"></p>
+      <p><button class="btn" type="submit">Send via email</button></p>
+      <p class="form-ok" id="form-ok" hidden></p>
+    </form>
+
+    <hr class="rule-thin">
+    <h2>Other places to find the work</h2>
+    <ul class="tick">
+      <li><strong>SpotX landing page:</strong> <a href="https://arminder-it.github.io/Spotx-landing-page/">arminder-it.github.io/Spotx-landing-page/</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/arminder-it">github.com/arminder-it</a></li>
+      <li><strong>Email:</strong> <a href="mailto:operations@itssorted.com">operations@itssorted.com</a></li>
+    </ul>
+    <div class="note">
+      <p><strong>About the email address.</strong> The address on this page is the operations inbox already on record. If you have a different personal email you&rsquo;d rather publish here, tell me and I&rsquo;ll change it — see the README in the site files, under &ldquo;To confirm before publishing&rdquo;.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Arminder</h3>
+        <p>IT and Operations Head, SpotX and Spotlight. Parent company: Skuka.</p>
+        <p><a href="mailto:operations@itssorted.com">operations@itssorted.com</a></p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../work/">Work</a></li>
+          <li><a href="../contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Help &amp; legal</h3>
+        <ul>
+          <li><a href="../support/">Support</a></li>
+          <li><a href="../privacy-policy/">Privacy Policy</a></li>
+          <li><a href="../terms-of-service/">Terms of Service</a></li>
+          <li><a href="../cancellation-policy/">Cancellation Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base"><span>&copy; <span id="year">2026</span> Arminder</span><span>SpotX · Spotlight · Skuka</span></div>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
